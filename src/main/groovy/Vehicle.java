@@ -14,13 +14,17 @@ public class Vehicle {
 
 
 
-       public Vehicle(long vehicleId, String makeModel,String vehicleColor,int odometerReading, float vehiclePrice){
+       public Vehicle(long vehicleId, String makeModel,String Color,int odometerReading, float vehiclePrice){
            this.vehicleId = vehicleId;
            this.makeModel = makeModel;
-           this.vehicleColor = vehicleColor;
+           this.vehicleColor = Color;
            this.odometerReading = odometerReading;
            this.vehiclePrice = vehiclePrice;
        }
+
+
+
+
 
 // getters/setters
        public long getVehicleId(){
